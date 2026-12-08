@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mariana Rolim 👋
 
-<!--
-**MarianaRolimdev/MarianaRolimdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science Engineer who enjoys turning ideas into practical software, automation and developer tools.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Reusable AI skills, agents and plugins
+- Automation workflows and deployment documentation
+- Software projects across backend, web and scripting technologies
+- Academic and personal projects focused on learning by building
+
+
+## Featured projects
+
+- [Skills and Plugins](https://github.com/MarianaRolimdev/skills-and-plugins) — a public library of reusable AI skills, agents and plugins.
+- [Portfolio of Software and Programming Projects](https://github.com/MarianaRolimdev/Portfolio-of-software-and-programming-projects) — selected software, programming and cybersecurity projects.
+- [BSc Computer Science Engineering](https://github.com/MarianaRolimdev/BSc-Computer-Science-Engineering) — academic work, technical challenges and learning progress.
+- [WhatsApp Bot](https://github.com/MarianaRolimdev/whatsapp-bot) — an automation project for community messaging.
+
+## Interests
+
+AI-assisted development · software engineering · automation · developer experience · problem solving · continuous learning
+
+## Currently exploring
+
+How thoughtful workflows, clear documentation and small reliable tools can make software development more accessible and effective.
+
+## Connect
+
+- GitHub: [@MarianaRolimdev](https://github.com/MarianaRolimdev)
+- Website: [marianarolim.dev](https://marianarolim.dev)
